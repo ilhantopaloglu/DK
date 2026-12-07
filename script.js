@@ -145,7 +145,8 @@ function saveAnswer(key, value) {
 
         case "degisiklik_tanimi":
         case "iyilestirme_tanimi":
-        case "kabiliyet_tanimi":
+        case "degisiklik_kabiliyet":
+        case "degisiklik_riski":
             reportData.aciklama = value;
             break;
 
