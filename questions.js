@@ -64,10 +64,10 @@ const flow = {
     degisiklik_riski: {
         text: "Değişiklik uygulanmaması halinde oluşacak riskleri belirtiniz",
         input: "textaera",
-        next: "hardware_apply_open_orders"
+        next: "degisiklik_kabiliyet"
     },
     
-    kabiliyet_tanimi: {
+    degisiklik_kabiliyet: {
         text: "Kazandırılan kabiliyeti tanımlayınız, gerekçesini ve faydasını belirtiniz",
         input: "textarea",
         next: "hardware_apply_open_orders"
