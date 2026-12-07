@@ -145,7 +145,7 @@ function saveAnswer(key, value) {
 
         case "degisiklik_tanimi":
         case "iyilestirme_tanimi":
-        case "onleyici_tanimi":
+        case "kabiliyet_tanimi":
             reportData.aciklama = value;
             break;
 
