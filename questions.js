@@ -9,7 +9,7 @@ const flow = {
         text: "Değişiklik tipi nedir?",
         answers: [
             { text: "Donanım Değişikliği", next: "hardware_update_reason" },
-            { text: "Donanım Çekirdeği/Yazılım Değişikliği", next: "software_update_reason" }
+            { text: "Yazılım Değişikliği", next: "software_update_reason" }
         ]
     },
 
@@ -20,14 +20,14 @@ const flow = {
     hardware_update_reason: {
         text: "Güncelleme nedeni nedir?",
         answers: [
-            { text: "Hata giderme", next: "hardware_nonconformity_level" },
-            { text: "İyileştirme", next: "iyilestirme_tanimi" },
-            { text: "Önleyici", next: "onleyici_tanimi" }
+            { text: "Bir uygunsuzluğun düzeltilmesi", next: "hardware_nonconformity_level" },
+            { text: "Yeni bir kabiliyet kazandırılması", next: "kabiliyet_tanimi" },
+            { text: "Bir iyileştirme fırsatının değerlendirilmesi", next: "iyilestirme_tanimi" }
         ]
     },
 
     hardware_nonconformity_level: {
-        text: "Uygunsuzluk hangi seviyede yaşandı?",
+        text: "Uygunsuzluk ilk hangi seviyede yaşandı?",
         answers: [
             { text: "Dokümanı güncellenen donanım seviyesinde", next: "nonconformity_activity" },
             { text: "Donanımın üst seviyesinde", next: "nonconformity_activity" }
@@ -56,19 +56,25 @@ const flow = {
     },
 
     degisiklik_tanimi: {
-        text: "Yapılan değişikliği ve gerekçesini belirtiniz",
+        text: "Yapılan değişikliği tanımlayınız",
         input: "textarea",
+        next: "degisiklik_riski"
+    },
+    
+    degisiklik_riski: {
+        text: "Değişiklik uygulanmaması halinde oluşacak riskleri belirtiniz",
+        input: "textaera",
         next: "hardware_apply_open_orders"
     },
     
-    iyilestirme_tanimi: {
-        text: "Yapılan iyileştirmeyi ve gerekçesini belirtiniz",
+    kabiliyet_tanimi: {
+        text: "Kazandırılan kabiliyeti tanımlayınız, gerekçesini ve faydasını belirtiniz",
         input: "textarea",
         next: "hardware_apply_open_orders"
     },
 
-    onleyici_tanimi: {
-        text: "Yapılan önleyici çalışmayı ve gerekçesini belirtiniz",
+    iyilestirme_tanimi: {
+        text: "Yapılan iyileştirmeyi tanımlayınız, gerekçesini ve faydasını belirtiniz",
         input: "textarea",
         next: "hardware_apply_open_orders"
     },
